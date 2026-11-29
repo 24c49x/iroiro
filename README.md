@@ -1,1 +1,1 @@
-https://bat-dual-walter-unwrap.trycloudflare.com
+https://restrictions-presentations-load-avatar.trycloudflare.com
