@@ -1,1 +1,1 @@
-https://powered-aaa-greetings-integrity.trycloudflare.com
+https://figure-pricing-monitored-departure.trycloudflare.com
