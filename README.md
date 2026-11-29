@@ -1,1 +1,1 @@
-https://released-joel-jenny-sectors.trycloudflare.com
+https://applies-finance-diane-detailed.trycloudflare.com
