@@ -1,1 +1,1 @@
-https://figure-pricing-monitored-departure.trycloudflare.com
+https://assessment-racing-combinations-silence.trycloudflare.com
