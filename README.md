@@ -1,1 +1,1 @@
-https://ftp-insert-publisher-fed.trycloudflare.com
+https://handbook-pays-storm-adaptor.trycloudflare.com
