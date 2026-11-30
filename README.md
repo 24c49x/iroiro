@@ -1,1 +1,1 @@
-https://republican-departments-level-unions.trycloudflare.com
+https://buffer-dame-mobiles-groups.trycloudflare.com
