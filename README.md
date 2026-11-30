@@ -1,1 +1,1 @@
-https://handbook-pays-storm-adaptor.trycloudflare.com
+https://charges-creek-conferencing-nirvana.trycloudflare.com
