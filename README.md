@@ -1,1 +1,1 @@
-https://clark-acknowledge-communist-picture.trycloudflare.com
+https://derek-feat-generator-future.trycloudflare.com
