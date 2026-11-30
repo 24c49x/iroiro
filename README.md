@@ -1,1 +1,1 @@
-https://fixtures-temporarily-banner-whose.trycloudflare.com
+https://guy-dual-firefox-subscriptions.trycloudflare.com
