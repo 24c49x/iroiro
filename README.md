@@ -1,1 +1,1 @@
-https://legend-suddenly-anthropology-doing.trycloudflare.com
+https://volt-create-impression-laundry.trycloudflare.com
