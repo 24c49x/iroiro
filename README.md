@@ -1,1 +1,1 @@
-https://trustees-reduced-traditional-notification.trycloudflare.com
+https://clark-acknowledge-communist-picture.trycloudflare.com
