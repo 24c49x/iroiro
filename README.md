@@ -1,1 +1,1 @@
-https://lat-hotels-align-wearing.trycloudflare.com
+https://heated-fails-crafts-acknowledged.trycloudflare.com
