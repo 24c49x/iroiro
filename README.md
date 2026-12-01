@@ -1,1 +1,1 @@
-https://auto-fwd-cattle-projects.trycloudflare.com
+https://fig-switched-transit-above.trycloudflare.com
