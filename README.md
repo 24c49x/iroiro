@@ -1,1 +1,1 @@
-https://miles-pickup-minimize-ways.trycloudflare.com
+https://president-solution-solving-cooler.trycloudflare.com
