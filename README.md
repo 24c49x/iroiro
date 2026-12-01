@@ -1,1 +1,1 @@
-https://assumptions-chicago-berkeley-hostels.trycloudflare.com
+https://cargo-precipitation-friday-normal.trycloudflare.com
