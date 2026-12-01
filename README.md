@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://routine-cfr-screen-filling.trycloudflare.com
