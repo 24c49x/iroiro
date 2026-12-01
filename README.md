@@ -1,1 +1,1 @@
-https://monitor-compare-issued-contributors.trycloudflare.com
+https://duke-occupational-urban-indiana.trycloudflare.com
