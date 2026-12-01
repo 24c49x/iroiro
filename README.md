@@ -1,1 +1,1 @@
-https://allowance-colleagues-sisters-superior.trycloudflare.com
+https://monitor-compare-issued-contributors.trycloudflare.com
