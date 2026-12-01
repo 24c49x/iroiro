@@ -1,1 +1,1 @@
-https://santa-simultaneously-contests-metric.trycloudflare.com
+https://simply-treo-mobiles-plays.trycloudflare.com
