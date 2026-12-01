@@ -1,1 +1,1 @@
-https://thanksgiving-fusion-webshots-rocks.trycloudflare.com
+https://santa-simultaneously-contests-metric.trycloudflare.com
