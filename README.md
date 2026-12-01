@@ -1,1 +1,1 @@
-https://subscribe-postposted-tiger-coordinator.trycloudflare.com
+https://min-please-plot-relatives.trycloudflare.com
