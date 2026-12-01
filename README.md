@@ -1,1 +1,1 @@
-https://cargo-precipitation-friday-normal.trycloudflare.com
+https://lat-hotels-align-wearing.trycloudflare.com
