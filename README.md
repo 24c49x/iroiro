@@ -1,1 +1,1 @@
-https://charts-stylus-wireless-parameter.trycloudflare.com
+https://implies-must-they-arch.trycloudflare.com
