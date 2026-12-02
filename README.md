@@ -1,1 +1,1 @@
-https://clan-defeat-chemistry-heroes.trycloudflare.com
+https://effectively-vertical-floor-heard.trycloudflare.com
