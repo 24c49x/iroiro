@@ -1,1 +1,1 @@
-https://dishes-soul-menus-describes.trycloudflare.com
+https://rights-chains-cats-written.trycloudflare.com
