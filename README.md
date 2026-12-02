@@ -1,1 +1,1 @@
-https://jurisdiction-samples-educators-cutting.trycloudflare.com
+https://bishop-create-hey-clusters.trycloudflare.com
