@@ -1,1 +1,1 @@
-https://hip-versions-rules-replacing.trycloudflare.com
+https://beats-wallace-proposition-receiving.trycloudflare.com
