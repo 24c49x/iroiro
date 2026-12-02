@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://invitation-asus-jungle-darwin.trycloudflare.com
