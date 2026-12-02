@@ -1,1 +1,1 @@
-https://horses-loc-million-vary.trycloudflare.com
+https://mechanism-craig-timely-compressed.trycloudflare.com
