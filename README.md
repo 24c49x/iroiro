@@ -1,1 +1,1 @@
-https://beats-wallace-proposition-receiving.trycloudflare.com
+https://figure-uncle-specifications-aberdeen.trycloudflare.com
