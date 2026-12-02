@@ -1,1 +1,1 @@
-https://mechanism-craig-timely-compressed.trycloudflare.com
+https://technology-moon-typical-character.trycloudflare.com
