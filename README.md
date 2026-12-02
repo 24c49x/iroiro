@@ -1,1 +1,1 @@
-https://pamela-compliance-stan-adelaide.trycloudflare.com
+https://commitments-gone-would-indicating.trycloudflare.com
