@@ -1,1 +1,1 @@
-https://figure-uncle-specifications-aberdeen.trycloudflare.com
+https://jurisdiction-samples-educators-cutting.trycloudflare.com
