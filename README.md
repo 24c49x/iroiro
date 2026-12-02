@@ -1,1 +1,1 @@
-https://prepare-brakes-bestsellers-tattoo.trycloudflare.com
+https://api.trycloudflare.com
