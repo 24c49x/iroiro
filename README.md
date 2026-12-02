@@ -1,1 +1,1 @@
-https://bishop-create-hey-clusters.trycloudflare.com
+https://amazing-assembled-nurse-measurement.trycloudflare.com
