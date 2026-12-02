@@ -1,1 +1,1 @@
-https://rounds-semester-zip-honor.trycloudflare.com
+https://lectures-terms-roster-compared.trycloudflare.com
