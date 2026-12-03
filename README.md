@@ -1,1 +1,1 @@
-https://continued-col-museum-focusing.trycloudflare.com
+https://penalties-medication-controller-virtual.trycloudflare.com
