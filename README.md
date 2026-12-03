@@ -1,1 +1,1 @@
-https://reaches-wanna-contracts-guests.trycloudflare.com
+https://mike-risks-training-fails.trycloudflare.com
