@@ -1,1 +1,1 @@
-https://send-psychology-diane-skins.trycloudflare.com
+https://api.trycloudflare.com
