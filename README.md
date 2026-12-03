@@ -1,1 +1,1 @@
-https://mike-risks-training-fails.trycloudflare.com
+https://consumption-projector-journals-chancellor.trycloudflare.com
