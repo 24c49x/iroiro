@@ -1,1 +1,1 @@
-https://consumption-projector-journals-chancellor.trycloudflare.com
+https://mobility-when-cake-math.trycloudflare.com
