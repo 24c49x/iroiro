@@ -1,1 +1,1 @@
-https://der-ntsc-trails-frontier.trycloudflare.com
+https://exchange-consent-beginner-acquisition.trycloudflare.com
