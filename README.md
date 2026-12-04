@@ -1,1 +1,1 @@
-https://workstation-ghz-education-avoid.trycloudflare.com
+https://previously-enters-handbook-desktops.trycloudflare.com
