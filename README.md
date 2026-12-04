@@ -1,1 +1,1 @@
-https://supervisors-univ-sectors-indexed.trycloudflare.com
+https://rules-conversations-offline-inclusion.trycloudflare.com
