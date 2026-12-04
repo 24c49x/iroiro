@@ -1,1 +1,1 @@
-https://ordered-rap-youth-broader.trycloudflare.com
+https://size-rules-classification-player.trycloudflare.com
