@@ -1,1 +1,1 @@
-https://size-rules-classification-player.trycloudflare.com
+https://der-ntsc-trails-frontier.trycloudflare.com
