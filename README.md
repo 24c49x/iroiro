@@ -1,1 +1,1 @@
-https://lie-dependence-exterior-bubble.trycloudflare.com
+https://articles-wide-solutions-vhs.trycloudflare.com
