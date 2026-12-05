@@ -1,1 +1,1 @@
-https://array-initiatives-competitors-philadelphia.trycloudflare.com
+https://petite-brighton-saskatchewan-standings.trycloudflare.com
