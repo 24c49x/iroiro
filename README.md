@@ -1,1 +1,1 @@
-https://articles-wide-solutions-vhs.trycloudflare.com
+https://patent-holders-spatial-continuous.trycloudflare.com
