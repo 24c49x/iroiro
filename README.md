@@ -1,1 +1,1 @@
-https://deal-browse-lit-spec.trycloudflare.com
+https://kde-artwork-encounter-academic.trycloudflare.com
