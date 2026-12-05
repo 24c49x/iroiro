@@ -1,1 +1,1 @@
-https://petite-brighton-saskatchewan-standings.trycloudflare.com
+https://society-astrology-polar-tip.trycloudflare.com
