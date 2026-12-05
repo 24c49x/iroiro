@@ -1,1 +1,1 @@
-https://cope-sunshine-ethernet-architect.trycloudflare.com
+https://deal-browse-lit-spec.trycloudflare.com
