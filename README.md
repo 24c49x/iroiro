@@ -1,1 +1,1 @@
-https://friday-rates-putting-tech.trycloudflare.com
+https://spend-reproductive-kijiji-refrigerator.trycloudflare.com
