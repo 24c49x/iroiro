@@ -1,1 +1,1 @@
-https://olympus-opponents-sas-receive.trycloudflare.com
+https://decreased-included-relief-announcements.trycloudflare.com
