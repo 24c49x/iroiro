@@ -1,1 +1,1 @@
-https://pharmaceutical-ppc-april-restrictions.trycloudflare.com
+https://paying-valid-generates-snake.trycloudflare.com
