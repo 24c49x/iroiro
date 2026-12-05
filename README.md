@@ -1,1 +1,1 @@
-https://ensure-some-more-focusing.trycloudflare.com
+https://friday-rates-putting-tech.trycloudflare.com
