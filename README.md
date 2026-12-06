@@ -1,1 +1,1 @@
-https://documented-hash-everything-ericsson.trycloudflare.com
+https://provide-sprint-submitted-democracy.trycloudflare.com
