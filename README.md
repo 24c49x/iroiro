@@ -1,1 +1,1 @@
-https://society-astrology-polar-tip.trycloudflare.com
+https://documented-hash-everything-ericsson.trycloudflare.com
