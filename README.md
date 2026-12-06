@@ -1,1 +1,1 @@
-https://exotic-highland-mutual-avoid.trycloudflare.com
+https://gary-chancellor-cooling-remote.trycloudflare.com
