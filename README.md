@@ -1,1 +1,1 @@
-https://became-res-minnesota-florida.trycloudflare.com
+https://his-funky-spectrum-mins.trycloudflare.com
