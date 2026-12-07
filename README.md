@@ -1,1 +1,1 @@
-https://universe-veteran-notify-enormous.trycloudflare.com
+https://conditioning-tracker-specialties-calculators.trycloudflare.com
