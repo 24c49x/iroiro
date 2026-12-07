@@ -1,1 +1,1 @@
-https://inputs-membership-slot-kingston.trycloudflare.com
+https://result-toys-situation-months.trycloudflare.com
