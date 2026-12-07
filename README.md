@@ -1,1 +1,1 @@
-https://planet-blues-cookies-victor.trycloudflare.com
+https://tue-swing-courage-mirror.trycloudflare.com
