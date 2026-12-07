@@ -1,1 +1,1 @@
-https://keeping-alignment-crystal-welcome.trycloudflare.com
+https://lip-late-nuclear-created.trycloudflare.com
