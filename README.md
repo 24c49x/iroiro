@@ -1,1 +1,1 @@
-https://tue-swing-courage-mirror.trycloudflare.com
+https://universe-veteran-notify-enormous.trycloudflare.com
