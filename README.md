@@ -1,1 +1,1 @@
-https://html-castle-simply-poker.trycloudflare.com
+https://function-fog-owned-comply.trycloudflare.com
