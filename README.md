@@ -1,1 +1,1 @@
-https://guides-pride-pull-formatting.trycloudflare.com
+https://completed-dont-part-against.trycloudflare.com
