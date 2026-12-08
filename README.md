@@ -1,1 +1,1 @@
-https://zinc-duty-lemon-desktop.trycloudflare.com
+https://toolbox-vpn-meanwhile-values.trycloudflare.com
