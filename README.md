@@ -1,1 +1,1 @@
-https://formerly-beneath-contrast-generate.trycloudflare.com
+https://wav-mlb-contest-palm.trycloudflare.com
