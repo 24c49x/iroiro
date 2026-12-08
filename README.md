@@ -1,1 +1,1 @@
-https://intervals-male-muscles-articles.trycloudflare.com
+https://fighter-pressed-field-scoring.trycloudflare.com
