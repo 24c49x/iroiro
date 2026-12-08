@@ -1,1 +1,1 @@
-https://fighter-pressed-field-scoring.trycloudflare.com
+https://quarters-baseball-photograph-plot.trycloudflare.com
