@@ -1,1 +1,1 @@
-https://coupon-juvenile-insights-lives.trycloudflare.com
+https://zinc-duty-lemon-desktop.trycloudflare.com
