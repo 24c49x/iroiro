@@ -1,1 +1,1 @@
-https://alien-amongst-outer-holder.trycloudflare.com
+https://vote-university-technological-grammar.trycloudflare.com
