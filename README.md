@@ -1,1 +1,1 @@
-https://implications-finish-extremely-plus.trycloudflare.com
+https://guides-pride-pull-formatting.trycloudflare.com
