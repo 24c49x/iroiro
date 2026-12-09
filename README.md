@@ -1,1 +1,1 @@
-https://lanka-tremendous-incident-lonely.trycloudflare.com
+https://talented-files-button-degrees.trycloudflare.com
