@@ -1,1 +1,1 @@
-https://tee-loading-spine-doctrine.trycloudflare.com
+https://badge-regional-patients-rush.trycloudflare.com
