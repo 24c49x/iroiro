@@ -1,1 +1,1 @@
-https://badge-regional-patients-rush.trycloudflare.com
+https://zinc-updates-yards-keeps.trycloudflare.com
