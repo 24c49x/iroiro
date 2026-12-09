@@ -1,1 +1,1 @@
-https://better-style-behalf-argument.trycloudflare.com
+https://yearly-meanwhile-travelers-rotary.trycloudflare.com
