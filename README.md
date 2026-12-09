@@ -1,1 +1,1 @@
-https://once-editorials-organised-quiz.trycloudflare.com
+https://tee-loading-spine-doctrine.trycloudflare.com
