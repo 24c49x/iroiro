@@ -1,1 +1,1 @@
-https://indicators-binding-volunteer-survive.trycloudflare.com
+https://seeking-vocabulary-globe-interactive.trycloudflare.com
