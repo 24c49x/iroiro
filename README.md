@@ -1,1 +1,1 @@
-https://blue-chose-continental-opposition.trycloudflare.com
+https://plates-budgets-made-equations.trycloudflare.com
