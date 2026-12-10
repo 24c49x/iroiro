@@ -1,1 +1,1 @@
-https://perspectives-syndicate-oxide-low.trycloudflare.com
+https://models-replacing-admitted-assume.trycloudflare.com
