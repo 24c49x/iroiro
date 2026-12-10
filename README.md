@@ -1,1 +1,1 @@
-https://plates-budgets-made-equations.trycloudflare.com
+https://crop-channels-patents-related.trycloudflare.com
