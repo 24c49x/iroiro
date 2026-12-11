@@ -1,1 +1,1 @@
-https://stuart-pie-characterization-grades.trycloudflare.com
+https://manuals-sign-papua-editors.trycloudflare.com
