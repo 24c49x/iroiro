@@ -1,1 +1,1 @@
-https://mainly-locator-residence-earning.trycloudflare.com
+https://console-proposed-colours-univ.trycloudflare.com
