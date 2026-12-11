@@ -1,1 +1,1 @@
-https://reg-country-explorer-susan.trycloudflare.com
+https://magnificent-perform-elite-threshold.trycloudflare.com
