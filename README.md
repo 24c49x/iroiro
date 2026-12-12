@@ -1,1 +1,1 @@
-https://yukon-hughes-relevance-condos.trycloudflare.com
+https://bundle-pocket-release-translated.trycloudflare.com
