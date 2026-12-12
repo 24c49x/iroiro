@@ -1,1 +1,1 @@
-https://beth-continuity-lit-filename.trycloudflare.com
+https://graph-intelligent-alumni-proposal.trycloudflare.com
