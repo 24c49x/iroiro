@@ -1,1 +1,1 @@
-https://combining-tmp-index-titanium.trycloudflare.com
+https://pharmaceuticals-clearing-coastal-awareness.trycloudflare.com
