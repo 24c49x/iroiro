@@ -1,1 +1,1 @@
-https://photograph-cdt-pubmed-dis.trycloudflare.com
+https://usr-astronomy-southern-situation.trycloudflare.com
