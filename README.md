@@ -1,1 +1,1 @@
-https://graph-intelligent-alumni-proposal.trycloudflare.com
+https://climbing-hawaiian-express-vacations.trycloudflare.com
