@@ -1,1 +1,1 @@
-https://ceo-details-vid-protect.trycloudflare.com
+https://analysis-eggs-style-pacific.trycloudflare.com
