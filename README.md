@@ -1,1 +1,1 @@
-https://gotten-quiet-ages-isa.trycloudflare.com
+https://auburn-gates-news-moments.trycloudflare.com
