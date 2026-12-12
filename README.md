@@ -1,1 +1,1 @@
-https://presentation-shanghai-testing-oriented.trycloudflare.com
+https://exercise-appointments-satisfactory-innovations.trycloudflare.com
