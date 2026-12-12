@@ -1,1 +1,1 @@
-https://cups-soccer-gym-statistical.trycloudflare.com
+https://specify-simpsons-info-matches.trycloudflare.com
