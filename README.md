@@ -1,1 +1,1 @@
-https://bundle-pocket-release-translated.trycloudflare.com
+https://controversial-linking-ricky-ping.trycloudflare.com
