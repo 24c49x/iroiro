@@ -1,1 +1,1 @@
-https://infant-recipes-acquire-managed.trycloudflare.com
+https://him-modified-favors-richardson.trycloudflare.com
