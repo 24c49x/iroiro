@@ -1,1 +1,1 @@
-https://frequently-stuff-accessibility-gmt.trycloudflare.com
+https://qty-base-continued-have.trycloudflare.com
