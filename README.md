@@ -1,1 +1,1 @@
-https://pdt-indicator-replies-reel.trycloudflare.com
+https://elegant-scales-rendered-king.trycloudflare.com
