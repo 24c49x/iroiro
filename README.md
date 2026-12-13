@@ -1,1 +1,1 @@
-https://qty-base-continued-have.trycloudflare.com
+https://armed-dark-monitor-endangered.trycloudflare.com
