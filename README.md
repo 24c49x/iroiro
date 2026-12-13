@@ -1,1 +1,1 @@
-https://extensive-subscription-les-again.trycloudflare.com
+https://ssl-solid-small-enrollment.trycloudflare.com
