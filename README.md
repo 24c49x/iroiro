@@ -1,1 +1,1 @@
-https://borders-kits-vip-decrease.trycloudflare.com
+https://triple-oscar-sci-addition.trycloudflare.com
