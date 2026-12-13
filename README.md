@@ -1,1 +1,1 @@
-https://designation-efforts-balloon-sector.trycloudflare.com
+https://borders-kits-vip-decrease.trycloudflare.com
