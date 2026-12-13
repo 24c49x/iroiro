@@ -1,1 +1,1 @@
-https://covers-claims-bosnia-chancellor.trycloudflare.com
+https://electron-fix-thing-inquiry.trycloudflare.com
