@@ -1,1 +1,1 @@
-https://from-afford-consolidation-mid.trycloudflare.com
+https://earning-children-cartoon-entities.trycloudflare.com
