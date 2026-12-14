@@ -1,1 +1,1 @@
-https://absolutely-surgeon-gnome-myers.trycloudflare.com
+https://environmental-displayed-standings-logos.trycloudflare.com
