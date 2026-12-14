@@ -1,1 +1,1 @@
-https://relying-translate-suspended-nevertheless.trycloudflare.com
+https://assure-layers-andale-fabrics.trycloudflare.com
