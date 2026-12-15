@@ -1,1 +1,1 @@
-https://periods-substance-amino-noble.trycloudflare.com
+https://blink-insights-soul-structured.trycloudflare.com
