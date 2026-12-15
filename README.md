@@ -1,1 +1,1 @@
-https://specialists-magnitude-perception-common.trycloudflare.com
+https://alberta-vancouver-pal-libraries.trycloudflare.com
