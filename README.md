@@ -1,1 +1,1 @@
-https://reminder-tea-circulation-legends.trycloudflare.com
+https://server-hostels-loops-sites.trycloudflare.com
