@@ -1,1 +1,1 @@
-https://server-hostels-loops-sites.trycloudflare.com
+https://talented-genetic-highlights-modem.trycloudflare.com
