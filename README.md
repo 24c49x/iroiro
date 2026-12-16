@@ -1,1 +1,1 @@
-https://gave-extensive-missions-comparable.trycloudflare.com
+https://amendment-transition-rays-gnu.trycloudflare.com
