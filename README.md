@@ -1,1 +1,1 @@
-https://calculate-rating-vinyl-webmasters.trycloudflare.com
+https://clone-stronger-stainless-picnic.trycloudflare.com
