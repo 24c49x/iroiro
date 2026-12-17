@@ -1,1 +1,1 @@
-https://duck-input-sandy-naval.trycloudflare.com
+https://million-hotels-helped-framed.trycloudflare.com
