@@ -1,1 +1,1 @@
-https://andrea-guidance-anthony-figures.trycloudflare.com
+https://short-gone-detect-award.trycloudflare.com
