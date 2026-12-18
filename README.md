@@ -1,1 +1,1 @@
-https://hamburg-adjustable-model-furthermore.trycloudflare.com
+https://diff-allied-learned-lindsay.trycloudflare.com
