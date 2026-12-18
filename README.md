@@ -1,1 +1,1 @@
-https://proxy-dried-sequence-enables.trycloudflare.com
+https://field-forge-considers-vocational.trycloudflare.com
