@@ -1,1 +1,1 @@
-https://entry-roommate-cradle-grammar.trycloudflare.com
+https://signal-sega-secretariat-partners.trycloudflare.com
