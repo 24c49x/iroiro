@@ -1,1 +1,1 @@
-https://review-superior-mentor-hearings.trycloudflare.com
+https://indicator-guns-imported-ranking.trycloudflare.com
