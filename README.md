@@ -1,1 +1,1 @@
-https://compared-living-accompanying-suspension.trycloudflare.com
+https://proxy-dried-sequence-enables.trycloudflare.com
