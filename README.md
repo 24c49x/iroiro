@@ -1,1 +1,1 @@
-https://signal-sega-secretariat-partners.trycloudflare.com
+https://girlfriend-sponsorship-end-differential.trycloudflare.com
