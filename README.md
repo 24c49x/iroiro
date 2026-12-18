@@ -1,1 +1,1 @@
-https://short-gone-detect-award.trycloudflare.com
+https://carl-vatican-mailman-bool.trycloudflare.com
