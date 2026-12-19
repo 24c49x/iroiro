@@ -1,1 +1,1 @@
-https://simulations-axis-minimize-demographic.trycloudflare.com
+https://contamination-bailey-normally-eat.trycloudflare.com
