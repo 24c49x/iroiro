@@ -1,1 +1,1 @@
-https://gonna-glossary-classroom-omaha.trycloudflare.com
+https://grid-colored-analysis-ent.trycloudflare.com
