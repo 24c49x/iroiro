@@ -1,1 +1,1 @@
-https://bug-educational-alice-elite.trycloudflare.com
+https://myself-anatomy-thompson-passive.trycloudflare.com
