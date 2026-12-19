@@ -1,1 +1,1 @@
-https://joe-cam-sparc-ware.trycloudflare.com
+https://mature-hobby-became-newsletters.trycloudflare.com
