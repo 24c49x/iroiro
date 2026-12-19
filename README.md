@@ -1,1 +1,1 @@
-https://mature-hobby-became-newsletters.trycloudflare.com
+https://quite-keith-retailer-algorithm.trycloudflare.com
