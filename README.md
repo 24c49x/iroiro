@@ -1,1 +1,1 @@
-https://trusted-browsers-assign-cdna.trycloudflare.com
+https://mines-inspiration-nearby-names.trycloudflare.com
