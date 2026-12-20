@@ -1,1 +1,1 @@
-https://adware-comfort-diamond-bin.trycloudflare.com
+https://edinburgh-correction-fun-curves.trycloudflare.com
