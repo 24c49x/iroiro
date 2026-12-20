@@ -1,1 +1,1 @@
-https://controlling-heavy-compiled-himself.trycloudflare.com
+https://soldier-feedback-cycling-ali.trycloudflare.com
