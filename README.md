@@ -1,1 +1,1 @@
-https://infrastructure-desirable-conceptual-lifestyle.trycloudflare.com
+https://primary-playstation-authorized-sport.trycloudflare.com
