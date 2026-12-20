@@ -1,1 +1,1 @@
-https://collectors-drag-date-controversial.trycloudflare.com
+https://lunch-nutten-balanced-bracket.trycloudflare.com
