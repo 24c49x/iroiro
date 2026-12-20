@@ -1,1 +1,1 @@
-https://mines-inspiration-nearby-names.trycloudflare.com
+https://preceding-initial-quiz-valley.trycloudflare.com
