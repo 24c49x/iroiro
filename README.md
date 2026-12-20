@@ -1,1 +1,1 @@
-https://seasonal-champions-ctrl-realistic.trycloudflare.com
+https://now-inquiry-shoot-skin.trycloudflare.com
