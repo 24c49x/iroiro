@@ -1,1 +1,1 @@
-https://different-reg-appendix-turbo.trycloudflare.com
+https://encryption-chose-minnesota-wales.trycloudflare.com
