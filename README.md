@@ -1,1 +1,1 @@
-https://word-tsunami-missile-net.trycloudflare.com
+https://seasonal-champions-ctrl-realistic.trycloudflare.com
