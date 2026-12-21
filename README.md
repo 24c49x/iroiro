@@ -1,1 +1,1 @@
-https://mega-rpg-stay-blocks.trycloudflare.com
+https://tractor-installed-united-professional.trycloudflare.com
