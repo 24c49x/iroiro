@@ -1,1 +1,1 @@
-https://identifier-button-widescreen-added.trycloudflare.com
+https://stronger-duration-indicating-cake.trycloudflare.com
