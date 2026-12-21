@@ -1,1 +1,1 @@
-https://syndrome-advertisement-ballot-hotels.trycloudflare.com
+https://stats-stanley-univ-professor.trycloudflare.com
