@@ -1,1 +1,1 @@
-https://locator-missile-keno-starting.trycloudflare.com
+https://vhs-carmen-relate-moscow.trycloudflare.com
