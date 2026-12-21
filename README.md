@@ -1,1 +1,1 @@
-https://build-talked-highland-license.trycloudflare.com
+https://complexity-humor-manufactured-disc.trycloudflare.com
