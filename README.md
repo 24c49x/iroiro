@@ -1,1 +1,1 @@
-https://vhs-carmen-relate-moscow.trycloudflare.com
+https://ruling-expression-courses-rica.trycloudflare.com
