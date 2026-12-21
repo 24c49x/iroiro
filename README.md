@@ -1,1 +1,1 @@
-https://rate-fireplace-longest-advertiser.trycloudflare.com
+https://locator-missile-keno-starting.trycloudflare.com
