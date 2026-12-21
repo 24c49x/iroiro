@@ -1,1 +1,1 @@
-https://organizer-originally-challenges-outline.trycloudflare.com
+https://station-wing-logo-interim.trycloudflare.com
