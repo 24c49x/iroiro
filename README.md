@@ -1,1 +1,1 @@
-https://southwest-behaviour-thomas-depending.trycloudflare.com
+https://mega-rpg-stay-blocks.trycloudflare.com
