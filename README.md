@@ -1,1 +1,1 @@
-https://flash-simply-identifier-charging.trycloudflare.com
+https://known-jpeg-himself-favor.trycloudflare.com
