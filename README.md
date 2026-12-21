@@ -1,1 +1,1 @@
-https://chi-james-segment-catering.trycloudflare.com
+https://flash-simply-identifier-charging.trycloudflare.com
