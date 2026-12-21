@@ -1,1 +1,1 @@
-https://tractor-installed-united-professional.trycloudflare.com
+https://basis-boot-hans-announced.trycloudflare.com
