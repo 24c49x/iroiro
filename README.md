@@ -1,1 +1,1 @@
-https://stronger-duration-indicating-cake.trycloudflare.com
+https://independently-result-aid-karl.trycloudflare.com
