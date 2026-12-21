@@ -1,1 +1,1 @@
-https://wal-subjective-trading-resumes.trycloudflare.com
+https://spots-ash-portal-marc.trycloudflare.com
