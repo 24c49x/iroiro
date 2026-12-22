@@ -1,1 +1,1 @@
-https://warnings-deaths-mid-firefox.trycloudflare.com
+https://reach-advert-promised-arizona.trycloudflare.com
