@@ -1,1 +1,1 @@
-https://instances-arabia-heavy-specials.trycloudflare.com
+https://officially-payment-pages-drum.trycloudflare.com
