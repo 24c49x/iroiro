@@ -1,1 +1,1 @@
-https://thanksgiving-horses-restricted-creation.trycloudflare.com
+https://sent-lafayette-bullet-conviction.trycloudflare.com
