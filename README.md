@@ -1,1 +1,1 @@
-https://prairie-phi-dock-life.trycloudflare.com
+https://warnings-deaths-mid-firefox.trycloudflare.com
