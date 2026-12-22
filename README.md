@@ -1,1 +1,1 @@
-https://recycling-walls-kim-evident.trycloudflare.com
+https://developed-crafts-rational-protocols.trycloudflare.com
