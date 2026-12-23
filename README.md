@@ -1,1 +1,1 @@
-https://result-avon-few-analysts.trycloudflare.com
+https://soup-giving-sensor-mode.trycloudflare.com
