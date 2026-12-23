@@ -1,1 +1,1 @@
-https://champagne-daisy-bond-coming.trycloudflare.com
+https://smart-magnet-membership-concord.trycloudflare.com
