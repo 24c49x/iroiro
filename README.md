@@ -1,1 +1,1 @@
-https://voice-spy-chart-com.trycloudflare.com
+https://memo-inputs-sunglasses-marked.trycloudflare.com
