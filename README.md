@@ -1,1 +1,1 @@
-https://translated-agreement-alternative-injuries.trycloudflare.com
+https://education-vegas-butler-sorry.trycloudflare.com
