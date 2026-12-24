@@ -1,1 +1,1 @@
-https://memo-inputs-sunglasses-marked.trycloudflare.com
+https://studies-folder-cottage-people.trycloudflare.com
