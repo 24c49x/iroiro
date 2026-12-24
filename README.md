@@ -1,1 +1,1 @@
-https://supervisor-decades-hub-incredible.trycloudflare.com
+https://aruba-warehouse-distribution-professional.trycloudflare.com
