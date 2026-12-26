@@ -1,1 +1,1 @@
-https://studies-folder-cottage-people.trycloudflare.com
+https://certificates-editor-clusters-tenant.trycloudflare.com
