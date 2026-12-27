@@ -1,1 +1,1 @@
-https://kinase-substitute-gtk-curtis.trycloudflare.com
+https://strip-nuts-removed-cottages.trycloudflare.com
