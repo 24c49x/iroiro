@@ -1,1 +1,1 @@
-https://sensor-urgent-wiley-ids.trycloudflare.com
+https://mysimon-adware-colored-hide.trycloudflare.com
