@@ -1,1 +1,1 @@
-https://recipes-telephone-img-thereof.trycloudflare.com
+https://economy-concern-hydraulic-items.trycloudflare.com
