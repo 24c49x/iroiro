@@ -1,1 +1,1 @@
-https://kai-increase-holdem-compatible.trycloudflare.com
+https://sensor-urgent-wiley-ids.trycloudflare.com
