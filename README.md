@@ -1,1 +1,1 @@
-https://mysimon-adware-colored-hide.trycloudflare.com
+https://scripts-acquisition-privilege-isaac.trycloudflare.com
