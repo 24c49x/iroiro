@@ -1,1 +1,1 @@
-https://touched-qualification-advertisers-baskets.trycloudflare.com
+https://power-having-parade-del.trycloudflare.com
