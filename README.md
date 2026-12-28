@@ -1,1 +1,1 @@
-https://generous-closed-available-enables.trycloudflare.com
+https://brought-fountain-stan-menu.trycloudflare.com
