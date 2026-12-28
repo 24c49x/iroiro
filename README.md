@@ -1,1 +1,1 @@
-https://scripts-acquisition-privilege-isaac.trycloudflare.com
+https://invitation-particles-protecting-innovative.trycloudflare.com
