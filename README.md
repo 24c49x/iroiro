@@ -1,1 +1,1 @@
-https://door-bet-urls-vary.trycloudflare.com
+https://miscellaneous-kurt-bath-out.trycloudflare.com
